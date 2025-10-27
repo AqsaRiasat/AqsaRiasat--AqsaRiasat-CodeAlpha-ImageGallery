@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simple Image Gallery</title>
+    <link rel="stylesheet" href="style.css" class="css">
+
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>My Image Gallery</h1>
+            <p class="sub">Click an image to view it larger or use filters below.</p>
+        </header>
+
+        <!-- Filter Buttons -->
+        <div class="buttons">
+            <button class="active" data-filter="all">All</button>
+            <button data-filter="nature">Nature</button>
+            <button data-filter="city">City</button>
+            <button data-filter="people">People</button>
+
+        </div>
+
+        <!-- Gallery -->
+        <section class="gallery">
+            <!-- City -->
+            <div class="card" data-category="city">
+                <img src="images/city reflection.jpg" alt="City Reflection">
+                <div class="title">City Reflection</div>
+            </div>
+            <div class="card" data-category="city">
+                <img src="images/neon street.jpg" alt="Neon Street">
+                <div class="title">Neon Street</div>
+            </div>
+            <div class="card" data-category="city">
+                <img src="images/old city.jpg" alt="Old City">
+                <div class="title">Old City</div>
+            </div>
+
+            <!-- People -->
+            <div class="card" data-category="people">
+                <img src="images/laughing friends.jpg" alt="Laughing Friends">
+                <div class="title">Laughing Friends</div>
+            </div>
+            <div class="card" data-category="people">
+                <img src="images/people.jpg" alt="People Portrait">
+                <div class="title">People Portrait</div>
+            </div>
+            <div class="card" data-category="people">
+                <img src="images/girl.jpg" alt="Girl Portrait">
+                <div class="title">Girl Portrait</div>
+            </div>
+
+            <!-- Nature -->
+            <div class="card" data-category="nature">
+                <img src="images/misty forest.jpg" alt="Misty Forest">
+                <div class="title">Misty Forest</div>
+            </div>
+            <div class="card" data-category="nature">
+                <img src="images/mountain lake.jpg" alt="Mountain Lake">
+                <div class="title">Mountain Lake</div>
+            </div>
+        </section>
+
+        <!-- Lightbox -->
+        <div class="lightbox">
+            <span class="close">&times;</span>
+            <img class="lightbox-img" src="" alt="">
+            <div class="nav">
+                <button id="prev">Prev</button>
+                <button id="next">Next</button>
+            </div>
+        </div>
+
+        <footer>
+            <p>Made with ❤️ by <strong>Aqsa Riyasat</strong> | © 2025 ImageGallery</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

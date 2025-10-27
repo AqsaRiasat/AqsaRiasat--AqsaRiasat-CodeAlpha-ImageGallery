@@ -1,0 +1,167 @@
+/* ---------- Basic Styling ---------- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0f1724;
+    color: #f1f5f9;
+    padding: 20px;
+    text-align: center;
+}
+
+/* ---------- Container ---------- */
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* ---------- Header ---------- */
+header {
+    margin-bottom: 20px;
+}
+
+.sub {
+    color: #94a3b8;
+    font-size: 15px;
+    margin-top: 5px;
+}
+
+/* ---------- Filter Buttons ---------- */
+.buttons {
+    margin-bottom: 25px;
+}
+
+.buttons button {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    color: #f1f5f9;
+    padding: 8px 14px;
+    margin: 4px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.buttons button:hover {
+    background-color: #334155;
+}
+
+.buttons .active {
+    background-color: #06b6d4;
+    color: #0f1724;
+}
+
+/* ---------- Gallery Layout ---------- */
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+/* ---------- Gallery Card ---------- */
+.card {
+    width: 200px;
+    border-radius: 8px;
+    overflow: hidden;
+    background-color: #1e293b;
+    transition: transform 0.3s ease;
+    cursor: pointer;
+    position: relative;
+}
+
+.card img {
+    width: 100%;
+    display: block;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card .title {
+    position: absolute;
+    bottom: 8px;
+    right: 8px;
+    background: rgba(0, 0, 0, 0.6);
+    color: #f1f5f9;
+    font-size: 13px;
+    padding: 4px 8px;
+    border-radius: 4px;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+/* Show title on hover */
+.card:hover .title {
+    opacity: 1;
+}
+
+
+/* ---------- Lightbox ---------- */
+.lightbox {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.8);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    z-index: 1000;
+}
+
+.lightbox-img {
+    width: 80%;
+    max-width: 300px;
+    border-radius: 6px;
+}
+
+.close {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    font-size: 30px;
+    color: white;
+    cursor: pointer;
+}
+
+/* ---------- Nav Buttons ---------- */
+.nav {
+    margin-top: 10px;
+}
+
+.nav button {
+    background-color: #06b6d4;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin: 0 5px;
+    color: #0f1724;
+    font-weight: bold;
+}
+
+.nav button:hover {
+    background-color: #0ea5e9;
+}
+
+footer {
+    margin-top: 40px;
+    color: #cbd5e1;
+    text-align: center;
+    letter-spacing: 0.5px;
+}
+
+/* ---------- Responsive Design ---------- */
+@media (max-width: 600px) {
+    .card {
+        width: 90%;
+    }
+}
